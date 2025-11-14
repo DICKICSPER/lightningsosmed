@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="icon.jpg" type="image/png">
+    <title>LightningSosmed - Jasa Suntik Followers & Engagement Terpercaya</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>LightningSosmed</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Beranda</a></li>
+                    <li><a href="#services" class="nav-link">Layanan</a></li>
+                    <li><a href="#packages" class="nav-link">Paket</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimoni</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Tingkatkan Engagement Sosial Media Anda</h1>
+                <p class="hero-subtitle">Jasa suntik followers, likes, dan engagement terpercaya dengan hasil real dan aman untuk semua platform sosial media</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50000">0</span>
+                        <span class="stat-label">Followers Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99">0</span>
+                        <span class="stat-label">Success Rate %</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#packages" class="btn btn-primary">Lihat Paket</a>
+                    <a href="#contact" class="btn btn-secondary">Konsultasi Gratis</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Berbagai layanan sosial media untuk meningkatkan presence online Anda</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="instagram">
+                    <div class="service-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram Services</h3>
+                    <ul>
+                        <li>Followers Instagram</li>
+                        <li>Likes & Comments</li>
+                        <li>Story Views</li>
+                        <li>Reel Views</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openServiceModal('instagram')">Detail Layanan</button>
+                </div>
+                <div class="service-card" data-service="tiktok">
+                    <div class="service-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3>TikTok Services</h3>
+                    <ul>
+                        <li>Followers TikTok</li>
+                        <li>Video Likes</li>
+                        <li>Video Views</li>
+                        <li>Comments</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openServiceModal('tiktok')">Detail Layanan</button>
+                </div>
+                <div class="service-card" data-service="youtube">
+                    <div class="service-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Services</h3>
+                    <ul>
+                        <li>Subscribers YouTube</li>
+                        <li>Video Views</li>
+                        <li>Likes & Comments</li>
+                        <li>Watch Time</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openServiceModal('youtube')">Detail Layanan</button>
+                </div>
+                <div class="service-card" data-service="facebook">
+                    <div class="service-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Facebook Services</h3>
+                    <ul>
+                        <li>Page Likes</li>
+                        <li>Post Likes</li>
+                        <li>Followers</li>
+                        <li>Comments & Shares</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="openServiceModal('facebook')">Detail Layanan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Paket Layanan</h2>
+                <p>Pilih paket yang sesuai dengan kebutuhan dan budget Anda</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Paket FYP Tik Tok A</h3>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="amount">10,000</span>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> 5.000 Likes</li>
+                        <li><i class="fas fa-check"></i> 500 Share</li>
+                        <li><i class="fas fa-check"></i> 2.000 Save</li>
+                        <li><i class="fas fa-check"></i> 10.000 Views</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectPackage('starter')">Beli Sekarang</button>
+                </div>
+                <div class="package-card featured">
+                    <div class="package-badge">Terpopuler</div>
+                    <div class="package-header">
+                        <h3>Paket FYP Tik Tok B</h3>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="amount">25,000</span>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> 10.000 Likes</li>
+                        <li><i class="fas fa-check"></i> 2.000 Share</li>
+                        <li><i class="fas fa-check"></i> 5.000 Save</li>
+                        <li><i class="fas fa-check"></i> 20.000 View</li>
+                        <li><i class="fas fa-check"></i> Garansi On 30 Days</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectPackage('professional')">Beli Sekarang</button>
+                </div>
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Paket FYP Tik Tok C</h3>
+                        <div class="package-price">
+                            <span class="currency">Rp</span>
+                            <span class="amount">35,000</span>
+                        </div>
+                    </div>
+                    <ul class="package-features">
+                        <li><i class="fas fa-check"></i> 20.000 Likes</li>
+                        <li><i class="fas fa-check"></i> 5.000 Share</li>
+                        <li><i class="fas fa-check"></i> 7.000 Save</li>
+                        <li><i class="fas fa-check"></i>30.000 View </li>
+                        <li><i class="fas fa-check"></i> Garansi On 30 Days</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="selectPackage('enterprise')">Beli Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Testimoni Pelanggan</h2>
+                <p>Apa kata mereka yang sudah menggunakan layanan kami</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Layanan sangat memuaskan! Followers Instagram saya naik drastis dan engagement juga meningkat. Sangat recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Wijaya</h4>
+                                <span>Content Creator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Pelayanan cepat dan hasilnya real. TikTok saya jadi viral setelah menggunakan jasa ini. Terima kasih SosmedBoost!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Andi Pratama</h4>
+                                <span>Influencer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Harga terjangkau dengan kualitas terbaik. Channel YouTube saya berkembang pesat berkat layanan mereka."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Maya Sari</h4>
+                                <span>YouTuber</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="prev-btn" onclick="prevTestimonial()"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-btn" onclick="nextTestimonial()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Siap membantu Anda 24/7. Konsultasi gratis!</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>+62 831-9738-5010</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ee87808881ae9d819d838b8a8c81819d9ac08d8183">[email&#160;protected]</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Jam Operasional</h4>
+                            <p>24/7 Online</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="submitForm(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Nama Lengkap</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required>
+                        <label for="phone">Nomor WhatsApp</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" required>
+                            <option value="">Pilih Layanan</option>
+                            <option value="instagram">Instagram Services</option>
+                            <option value="tiktok">TikTok Services</option>
+                            <option value="youtube">YouTube Services</option>
+                            <option value="facebook">Facebook Services</option>
+                        </select>
+                        <label for="service">Layanan</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Pesan</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>LightningSosmed</span>
+                    </div>
+                    <p>Jasa suntik sosial media terpercaya dengan hasil real dan aman untuk semua platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#services">Instagram</a></li>
+                        <li><a href="#services">TikTok</a></li>
+                        <li><a href="#services">YouTube</a></li>
+                        <li><a href="#services">Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#home">Tentang Kami</a></li>
+                        <li><a href="#testimonials">Testimoni</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> +62 831-9738-5010</li>
+                        <li><i class="fas fa-envelope"></i> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5a33343c351a293529373f3e383535292e74393537">[email&#160;protected]</a></li>
+                        <li><i class="fas fa-clock"></i> 24/7 Online</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LightningSosmed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modal -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Detail Layanan</h3>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h3>Pesan Terkirim!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Terima kasih! Pesan Anda telah terkirim. Tim kami akan segera menghubungi Anda.</p>
+                <button class="btn btn-primary" onclick="closeModal()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script.js"></script>
+</body>
+
+</html>
